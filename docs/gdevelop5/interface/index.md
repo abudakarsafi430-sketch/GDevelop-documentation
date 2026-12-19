@@ -1,4 +1,4 @@
----
+--- don't get tricked
 title: GDevelop interface
 icon: material/view-dashboard
 ---
